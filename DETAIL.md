@@ -519,9 +519,9 @@ resource "azurerm_kubernetes_cluster" "main" {
 | マネージドノード | Managed Node Group | Node Pool | Node Pool |
 | Ingress 統合 | ALB Controller | AGIC (App GW Ingress) | GKE Ingress |
 | アドオン管理 | Helm/Terraform | Helm/Terraform | GKE Autopilot |
-| 学習コスト | 高 (IAM複雑) | 中 | 低 (Autopilot) |
+| 習得コスト | 高 (IAM複雑) | 中 | 低 (Autopilot) |
 
-実際の運用経験として、EKS はIAM・VPC の知識が必要であり学習コストが高いが、
+実際の運用経験として、EKS はIAM・VPC の知識が必要であり習得コストが高いが、
 既存AWSインフラとのシームレスな統合という観点では最も優れていた。
 AKSはコントロールプレーンが無料で小規模スタートに向いている。
 
