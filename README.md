@@ -4,7 +4,7 @@
 
 Terraform を使用して AWS EKS (Elastic Kubernetes Service) を IaC (Infrastructure as Code) で構築。  
 VPC・Subnet・NAT Gateway・IRSA・aws-auth まで完全自動化。  
-AKS (Azure)・GKE (Google) との比較学習も含む。
+AKS (Azure)・GKE (Google) との比較検証も含む。
 
 ## 技術スタック
 
