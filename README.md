@@ -38,13 +38,6 @@ EKS Cluster
 - ALB Controller Helm チャート導入
 - Kubernetes Deployment / Ingress マニフェスト作成
 
-## 面接話術
-
-> 「TerraformのAWS公式モジュールを活用してEKSクラスタを完全IaC化しました。  
-> IRSAパターンでワーカーノードに直接IAM権限を付与せず、  
-> Service Accountにロールをバインドする最小権限設計を実装しています。  
-> aws-auth ConfigMapの管理もTerraformに組み込み、手動操作を排除しました。」
-
 ## 保留コードファイル一覧
 
 | ファイル | 内容 |
